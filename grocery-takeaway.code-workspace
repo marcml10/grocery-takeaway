@@ -1,0 +1,11 @@
+{
+  "folders": [
+    { "name": "Contracts", "path": "grocery-shared-contracts" },
+    { "name": "API (Express + Mongo)", "path": "grocery-api" },
+    { "name": "Customer Web", "path": "grocery-customer-web" },
+    { "name": "Store Admin", "path": "grocery-store-admin" }
+  ],
+  "settings": {
+    "code0.repoScanRoots": ["/home/esaumuieh/kaita_koime/Projects/grocery-takeaway"]
+  }
+}

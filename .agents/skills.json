@@ -1,0 +1,18 @@
+{
+  "entries": [
+    { "path": "grocery-shared-contracts/.agents/skills" },
+    {
+      "path": "grocery-api/.agents/skills",
+      "exclude": [
+        "mongodb",
+        "mongodb-atlas-stream-processing",
+        "mongodb-mcp-setup",
+        "mongodb-natural-language-querying",
+        "mongodb-qe-size-estimation",
+        "mongodb-search-and-ai"
+      ]
+    },
+    { "path": "grocery-customer-web/.agents/skills" },
+    { "path": "grocery-store-admin/.agents/skills" }
+  ]
+}

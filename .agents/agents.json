@@ -1,0 +1,8 @@
+{
+  "entries": [
+    { "path": "grocery-shared-contracts/.agents/agents" },
+    { "path": "grocery-api/.agents/agents" },
+    { "path": "grocery-customer-web/.agents/agents" },
+    { "path": "grocery-store-admin/.agents/agents" }
+  ]
+}

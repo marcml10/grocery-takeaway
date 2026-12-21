@@ -1,0 +1,11 @@
+# Child repositories (managed independently with their own .git)
+/grocery-shared-contracts/
+/grocery-api/
+/grocery-customer-web/
+/grocery-store-admin/
+
+# Root local dependencies & secrets
+/node_modules/
+.env
+.env.local
+.env.*.local
